@@ -1,0 +1,7 @@
+{
+  "name": "BRCGS Clause 3 Assistant",
+  "description": "A voice-enabled assistant for BRCGS Food Safety Issue 9, Clause 3.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
